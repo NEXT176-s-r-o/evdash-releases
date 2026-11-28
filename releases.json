@@ -5,6 +5,16 @@
   "releases": [
     {
       "version": "1.4.14",
+      "build": 1009,
+      "tag": "v1.4.14-1009",
+      "publishedAt": "2026-11-28T18:35:31Z",
+      "apk": "evdash-1.4.14-1009.apk",
+      "sha256": "1060735048685822f34ddf2c968dcf60ef8d46a2f73a57d1b23740a6cde9d78c",
+      "downloadUrl": "https://github.com/NEXT176-s-r-o/evdash-releases/releases/download/v1.4.14-1009/evdash-1.4.14-1009.apk",
+      "notes": "1.4.14 (1009): Trip graphs no longer draw a line across a connection loss or a long gap in the data. BMW 225xe: the Pre-purchase Check lets you pick the pack (7.6 or 10 kWh) as the capacity reference. Vehicle picker: the percentage is labelled \"Profile coverage\". Ford F-150 Lightning Flash 123 kWh (2025) added, experimental. Cupra Born 58 kWh: speed, battery voltage and current refresh more often. Graphic Android Auto gauges."
+    },
+    {
+      "version": "1.4.14",
       "build": 1008,
       "tag": "v1.4.14-1008",
       "publishedAt": "2026-11-27T11:44:56Z",
