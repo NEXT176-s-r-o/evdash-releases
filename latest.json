@@ -4,12 +4,12 @@
   "packageId": "sk.next176.evdashapp",
   "release": {
     "version": "1.4.14",
-    "build": 1009,
-    "tag": "v1.4.14-1009",
-    "publishedAt": "2026-11-28T18:35:31Z",
-    "apk": "evdash-1.4.14-1009.apk",
-    "sha256": "1060735048685822f34ddf2c968dcf60ef8d46a2f73a57d1b23740a6cde9d78c",
-    "downloadUrl": "https://github.com/NEXT176-s-r-o/evdash-releases/releases/download/v1.4.14-1009/evdash-1.4.14-1009.apk",
-    "notes": "1.4.14 (1009): Trip graphs no longer draw a line across a connection loss or a long gap in the data. BMW 225xe: the Pre-purchase Check lets you pick the pack (7.6 or 10 kWh) as the capacity reference. Vehicle picker: the percentage is labelled \"Profile coverage\". Ford F-150 Lightning Flash 123 kWh (2025) added, experimental. Cupra Born 58 kWh: speed, battery voltage and current refresh more often. Graphic Android Auto gauges."
+    "build": 1010,
+    "tag": "v1.4.14-1010",
+    "publishedAt": "2026-11-30T19:39:40Z",
+    "apk": "evdash-1.4.14-1010.apk",
+    "sha256": "5b689b8022c37ab9d11f047c99334d2642d8ed6f0d9a60a4d6994a2c86cff2ba",
+    "downloadUrl": "https://github.com/NEXT176-s-r-o/evdash-releases/releases/download/v1.4.14-1010/evdash-1.4.14-1010.apk",
+    "notes": "1.4.14 (1010): 57 new vehicle models and battery sizes, experimental. Android Auto: auto-connect keeps retrying while the adapter is asleep and no longer hangs at \"scanning\". Tata Harrier EV 75 kWh: real charging current, power and state, new BMS readings in All Sensors. Hyundai Ioniq 28 kWh (2018): door and trunk status. Peugeot e-308 54 kWh: no false ignition OFF, SoC from the BMS instead of the lowest cell (experimental). Škoda Enyaq iV 80 and Fiat Grande Panda Electric: fixed trip figures. New readings for Audi e-tron, Mini Cooper SE, Subaru Solterra and Ford F-150 Lightning Flash, some experimental. Jaecoo J5 EV 50.6 kWh: speed corrected, experimental. Graphic Android Auto gauges."
   }
 }
