@@ -5,6 +5,16 @@
   "releases": [
     {
       "version": "1.4.14",
+      "build": 1013,
+      "tag": "v1.4.14-1013",
+      "publishedAt": "2026-12-04T08:19:57Z",
+      "apk": "evdash-1.4.14-1013.apk",
+      "sha256": "67fe7755e0c96f69239bb96203870cc59312a1cf70a52877c3c23d35552f0751",
+      "downloadUrl": "https://github.com/NEXT176-s-r-o/evdash-releases/releases/download/v1.4.14-1013/evdash-1.4.14-1013.apk",
+      "notes": "1.4.14 (1013): BYD Dolphin 44.9 kWh: gear, motor rpm, accelerator pedal and DC voltages. Chevrolet Blazer EV and Honda Prologue: pack voltage, cells and more battery data (experimental). BMW i3: charging is detected, charger power per module. Newer BMW plug-in hybrids: engine readings should now answer. Trips: a charge while disconnected no longer counts as regen. Live data no longer stalls on a reply it cannot decode. Corrected: the false coolant tile on VW ID. / Enyaq / Born / Q4, DFSK EC35 speed, Hyundai / Kia battery inlet temperature. Chery QQ3 EV 41.28 kWh: its own readings (experimental). New readings for several models, some experimental. Graphic Android Auto gauges."
+    },
+    {
+      "version": "1.4.14",
       "build": 1011,
       "tag": "v1.4.14-1011",
       "publishedAt": "2026-12-02T21:02:18Z",

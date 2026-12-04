@@ -4,12 +4,12 @@
   "packageId": "sk.next176.evdashapp",
   "release": {
     "version": "1.4.14",
-    "build": 1011,
-    "tag": "v1.4.14-1011",
-    "publishedAt": "2026-12-02T21:02:18Z",
-    "apk": "evdash-1.4.14-1011.apk",
-    "sha256": "22a9e672ca3122d3c65adb9429731379874caf67947af4bd6ad8fb744b943a08",
-    "downloadUrl": "https://github.com/NEXT176-s-r-o/evdash-releases/releases/download/v1.4.14-1011/evdash-1.4.14-1011.apk",
-    "notes": "1.4.14 (1011): Peugeot e-308 54 kWh: the battery SoC shows again on every BMS software. VW ID., Škoda Enyaq / Elroq, Cupra, Audi Q4 e-tron and Ford Explorer / Capri: battery and coolant temperatures below 0 °C now show. Ford hybrids and plug-ins: standard readings keep updating after the first cycle; Kuga PHEV pack voltage, current and power (experimental). Nissan Leaf: no false 0 % SoC, DC charging ends correctly. Hyundai / Kia / Genesis: no 0 % SoC flash from a blank battery reply. Corrected readings for the Vauxhall Corsa / Mokka Electric 54, Ioniq / Niro Hybrid and Fiat Grande Panda. New readings for several models, some experimental. Graphic Android Auto gauges."
+    "build": 1013,
+    "tag": "v1.4.14-1013",
+    "publishedAt": "2026-12-04T08:19:57Z",
+    "apk": "evdash-1.4.14-1013.apk",
+    "sha256": "67fe7755e0c96f69239bb96203870cc59312a1cf70a52877c3c23d35552f0751",
+    "downloadUrl": "https://github.com/NEXT176-s-r-o/evdash-releases/releases/download/v1.4.14-1013/evdash-1.4.14-1013.apk",
+    "notes": "1.4.14 (1013): BYD Dolphin 44.9 kWh: gear, motor rpm, accelerator pedal and DC voltages. Chevrolet Blazer EV and Honda Prologue: pack voltage, cells and more battery data (experimental). BMW i3: charging is detected, charger power per module. Newer BMW plug-in hybrids: engine readings should now answer. Trips: a charge while disconnected no longer counts as regen. Live data no longer stalls on a reply it cannot decode. Corrected: the false coolant tile on VW ID. / Enyaq / Born / Q4, DFSK EC35 speed, Hyundai / Kia battery inlet temperature. Chery QQ3 EV 41.28 kWh: its own readings (experimental). New readings for several models, some experimental. Graphic Android Auto gauges."
   }
 }
