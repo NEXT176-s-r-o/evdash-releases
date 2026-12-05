@@ -4,6 +4,16 @@
   "packageId": "sk.next176.evdashapp",
   "releases": [
     {
+      "version": "2.0.0",
+      "build": 1014,
+      "tag": "v2.0.0-1014",
+      "publishedAt": "2026-12-05T10:31:16Z",
+      "apk": "evdash-2.0.0-1014.apk",
+      "sha256": "01d7085c84e90ebea9fae81544be65bbc8f92e007e1450075e892ed497228233",
+      "downloadUrl": "https://github.com/NEXT176-s-r-o/evdash-releases/releases/download/v2.0.0-1014/evdash-2.0.0-1014.apk",
+      "notes": "2.0.0 (1014): New design: a vehicle overview on the home screen, labelled tabs and a connect button in the top bar. 3D vehicle for 14 models (Settings > 3D vehicle, off by default). Android Auto: Telemetry layout lets you pick Menu, Tiles or the graphical Tiles 2. Honda N-Van e: its own profile with battery data and 96 cells (experimental). Volvo EX30 64 kWh: battery capacity and the second-level cell charge extremes. VW ID. family: PTC heater current and power, no stale charge / discharge power, the odometer stays after a service screen. E-GMP: the motor temperature follows the rear motor. New readings for several models, some experimental."
+    },
+    {
       "version": "1.4.14",
       "build": 1013,
       "tag": "v1.4.14-1013",
