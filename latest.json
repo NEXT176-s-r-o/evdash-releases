@@ -4,12 +4,12 @@
   "packageId": "sk.next176.evdashapp",
   "release": {
     "version": "2.0.0",
-    "build": 1014,
-    "tag": "v2.0.0-1014",
-    "publishedAt": "2026-12-05T10:31:16Z",
-    "apk": "evdash-2.0.0-1014.apk",
-    "sha256": "01d7085c84e90ebea9fae81544be65bbc8f92e007e1450075e892ed497228233",
-    "downloadUrl": "https://github.com/NEXT176-s-r-o/evdash-releases/releases/download/v2.0.0-1014/evdash-2.0.0-1014.apk",
-    "notes": "2.0.0 (1014): New design: a vehicle overview on the home screen, labelled tabs and a connect button in the top bar. 3D vehicle for 14 models (Settings > 3D vehicle, off by default). Android Auto: Telemetry layout lets you pick Menu, Tiles or the graphical Tiles 2. Honda N-Van e: its own profile with battery data and 96 cells (experimental). Volvo EX30 64 kWh: battery capacity and the second-level cell charge extremes. VW ID. family: PTC heater current and power, no stale charge / discharge power, the odometer stays after a service screen. E-GMP: the motor temperature follows the rear motor. New readings for several models, some experimental."
+    "build": 1030,
+    "tag": "v2.0.0-1030",
+    "publishedAt": "2026-12-06T12:20:05Z",
+    "apk": "evdash-2.0.0-1030.apk",
+    "sha256": "693d0c40727a57148dbb18c5c2a82fdc336ea1f4d1811625de4f32c20d7af70b",
+    "downloadUrl": "https://github.com/NEXT176-s-r-o/evdash-releases/releases/download/v2.0.0-1030/evdash-2.0.0-1030.apk",
+    "notes": "2.0.0 (1030): The car on the home screen is now a 3D model: 16 models, new Tesla Model 3 (Highland) and Model Y (Juniper). Vehicle appearance: colour presets, previews of lights, doors and reverse, or your own picture instead of the model. Android Auto: Slovak labels on tiles and details, no cell voltages the car did not report. Hyundai IONIQ 5: charging flap open or closed. Mercedes EQC: pedal, motor torque and rpm. Kona, Ioniq and e-Niro: charger temperatures and pilot signal. New readings for many other models, some experimental."
   }
 }
