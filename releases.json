@@ -5,6 +5,16 @@
   "releases": [
     {
       "version": "2.0.0",
+      "build": 1032,
+      "tag": "v2.0.0-1032",
+      "publishedAt": "2026-12-08T14:09:27Z",
+      "apk": "evdash-2.0.0-1032.apk",
+      "sha256": "f424e3e80640fdc644058c3460e8b973033052d47d2fe5eaba36457812a7f75a",
+      "downloadUrl": "https://github.com/NEXT176-s-r-o/evdash-releases/releases/download/v2.0.0-1032/evdash-2.0.0-1032.apk",
+      "notes": "2.0.0 (1032): 3D car for 25 models, new Volkswagen ID.3, ID.4 and ID. Buzz, Kia EV3, Volvo EX30, BMW i3, Audi Q4 e-tron, Audi e-tron GT and Nissan Leaf (2018 and later). Navigation: alternative routes on the map, also in Android Auto. A reading that fails no longer freezes the dashboard. Volkswagen ID. and other MEB cars: the outside temperature as on the instrument cluster (≈). Own profiles for the Honda Clarity PHEV, Renault Twingo E-Tech 22 kWh and DFSK EC35. Hyundai and Kia E-GMP: no false motor torque when parked. Tata: more models on the Tata profile, live door states and motor speed. Volkswagen ID.3: corrected cabin temperature. Toyota bZ4X 64: charged energy includes DC charging. Pre-purchase check: fewer false cell warnings on LFP batteries. Privacy: no account credentials in drive history and no web address parameters in logs. New readings for many other models, some experimental."
+    },
+    {
+      "version": "2.0.0",
       "build": 1030,
       "tag": "v2.0.0-1030",
       "publishedAt": "2026-12-06T12:20:05Z",
