@@ -5,6 +5,16 @@
   "releases": [
     {
       "version": "2.0.0",
+      "build": 1033,
+      "tag": "v2.0.0-1033",
+      "publishedAt": "2026-12-09T10:25:22Z",
+      "apk": "evdash-2.0.0-1033.apk",
+      "sha256": "b28d749f22e976eb1b0414877fc58df6370e9db409473019e8cf7e2c443e121e",
+      "downloadUrl": "https://github.com/NEXT176-s-r-o/evdash-releases/releases/download/v2.0.0-1033/evdash-2.0.0-1033.apk",
+      "notes": "2.0.0 (1033): the 3D car turns to an open door or charge port when the car stops, and a custom color can be mixed with red, green and blue sliders. Android Auto: larger battery and compass values in split screen. Renault Twingo E-Tech 22 kWh: 96 cell voltages, temperatures, battery health and motor speed. Nissan Micra 40 kWh: speed and odometer. Toyota RAV4 Hybrid (XA40): motor speed and torque. Polestar 4: pack current, power and motor speed. Mitsubishi Outlander PHEV 20 kWh: steadier fuel level and outside temperature. Hyundai Ioniq 6 77 kWh: drive-unit temperatures below 0 °C. Lynk & Co 02, Geely Galaxy E5 and EX5: the charger's DC output shown as a current, not a limit. New readings for several other models, some experimental."
+    },
+    {
+      "version": "2.0.0",
       "build": 1032,
       "tag": "v2.0.0-1032",
       "publishedAt": "2026-12-08T14:09:27Z",
