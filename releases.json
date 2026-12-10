@@ -5,6 +5,16 @@
   "releases": [
     {
       "version": "2.0.0",
+      "build": 1034,
+      "tag": "v2.0.0-1034",
+      "publishedAt": "2026-12-10T12:33:42Z",
+      "apk": "evdash-2.0.0-1034.apk",
+      "sha256": "77335ce5329103a563602e797bb623702996f23fbb32125297bc3a01e2e29a51",
+      "downloadUrl": "https://github.com/NEXT176-s-r-o/evdash-releases/releases/download/v2.0.0-1034/evdash-2.0.0-1034.apk",
+      "notes": "2.0.0 (1034): Renault Zoe ZE40 and ZE20: available battery energy from the EV controller. Hyundai Ioniq Electric 28 kWh: turn signal and hazard state (candidate). Subaru Solterra: the battery heater temperature also before charging starts. DFSK EC35: pack current, battery power and charging state. Leapmotor C10: its own profile instead of generic OBD, with far fewer requests. Volvo EX30 on the KW327 link: battery data first when the car is quiet. Peugeot e-208 and siblings: no outdated odometer or incomplete cell sum in live values. Saved hybrid drives show fuel cost. New 3D cars: Mazda MX-30, Nissan Ariya, Nissan NV200. Translations fixed in 18 languages, Bulgarian largely rewritten. Android: the map no longer closes the app on a configuration change, and large exports share without running out of memory."
+    },
+    {
+      "version": "2.0.0",
       "build": 1033,
       "tag": "v2.0.0-1033",
       "publishedAt": "2026-12-09T10:25:22Z",
