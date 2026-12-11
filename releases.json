@@ -5,6 +5,16 @@
   "releases": [
     {
       "version": "2.0.0",
+      "build": 1035,
+      "tag": "v2.0.0-1035",
+      "publishedAt": "2026-12-11T22:50:46Z",
+      "apk": "evdash-2.0.0-1035.apk",
+      "sha256": "2d19af6f9f1fd9f9da99da1ba7e355b99566126d77677526ab4b174113318481",
+      "downloadUrl": "https://github.com/NEXT176-s-r-o/evdash-releases/releases/download/v2.0.0-1035/evdash-2.0.0-1035.apk",
+      "notes": "2.0.0 (1035): Adapter connect, drop and reconnect reworked (Bluetooth, Wi-Fi, ENET). Android Auto: a Connect adapter tile, and an optional Battery pump tile for the Subaru Solterra. Read DTCs: no erase for brake, steering and airbag units; their codes are still shown. Dashboard rows for ignition, charger, doors and A/C show only when the car reports them. Mazda MX-30, Fiat 500e and Ford hybrids read cell and tyre data only while a screen shows them, so the rest refreshes faster. New values: Cadillac Lyriq 102 (preliminary), Nissan LEAF e+ 62 motor and cabin, VW e-Golf charger temperature during AC charging, Kia EV6 and Hyundai Ioniq 5 63 kWh motor and inverter corrected, Audi Q6 e-tron and Porsche Macan Electric cell SoC no longer above 100 %, MINI Aceman 49 SoH and SoC (preliminary), Honda Civic, ZR-V, CR-V and Prelude e:HEV on the HR-V e:HEV profile (preliminary). New in the picker: Renault Samsung SM3 Z.E. Settings: a switch to withdraw consent for the community registries (ECU versions, fault codes). Remote Tuning sessions no longer include your location. Files older than \"Keep files locally\" are removed at app start."
+    },
+    {
+      "version": "2.0.0",
       "build": 1034,
       "tag": "v2.0.0-1034",
       "publishedAt": "2026-12-10T12:33:42Z",
