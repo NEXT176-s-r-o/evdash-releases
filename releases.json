@@ -5,6 +5,16 @@
   "releases": [
     {
       "version": "2.0.0",
+      "build": 1037,
+      "tag": "v2.0.0-1037",
+      "publishedAt": "2026-12-13T15:34:20Z",
+      "apk": "evdash-2.0.0-1037.apk",
+      "sha256": "b51672de330e3ed177cbb534fa0ad13c32b460ace4baebf97b3eff1fba10579e",
+      "downloadUrl": "https://github.com/NEXT176-s-r-o/evdash-releases/releases/download/v2.0.0-1037/evdash-2.0.0-1037.apk",
+      "notes": "2.0.0 (1037): Release builds no longer allow unencrypted http through the system network stack; Wi-Fi OBD adapters, Home Assistant and Loxone use the app's own connection and should work as before. A sign-in restored after a reinstall is no longer written to the backup file. Cells: cell numbers beside the min and max voltage, the BMS spread labelled, and a drive-test graph built from the recorded BMS min/max pair that shows why the test paused. Trips: when no speed is read from the car for 15 s, distance comes from GPS. 3D: new XPENG P7 (2022) with opening doors and charging flap, an animated Nissan e-NV200, and lights and doors that follow live data on every model. New values: Polestar 2 odometer and AC plug, Toyota bZ4X pack temperatures and charger values, DC charging recognised on Peugeot, Citroën, Opel, Vauxhall and DS, Renault 5 speed and outside temperature, Megane E-Tech 60 dash SoC (preliminary), Mercedes eVito and eSprinter service counters, and fixes for VW MEB, Tesla Model 3 / Y, MG4, MG ZS EV and more. Several new values are still preliminary."
+    },
+    {
+      "version": "2.0.0",
       "build": 1035,
       "tag": "v2.0.0-1035",
       "publishedAt": "2026-12-11T22:50:46Z",
