@@ -5,6 +5,16 @@
   "releases": [
     {
       "version": "2.0.0",
+      "build": 1039,
+      "tag": "v2.0.0-1039",
+      "publishedAt": "2026-12-14T21:41:26Z",
+      "apk": "evdash-2.0.0-1039.apk",
+      "sha256": "6490757920306e27fbc5051d1ddc3835934278732ff5ee56a7b0b5ca16a6f8e8",
+      "downloadUrl": "https://github.com/NEXT176-s-r-o/evdash-releases/releases/download/v2.0.0-1039/evdash-2.0.0-1039.apk",
+      "notes": "2.0.0 (1039): Ford S-MAX 2.5 HEV and Mondeo Combi 2.0 HEV can be picked in the vehicle list (development entries with standard OBD-II hybrid values). On the Android Auto screen the module temperature details show the battery coolant inlet and outlet, and an optional Battery inlet tile can be added. Module temperatures: min / avg / max come from one set of current readings. New or fixed values: Jaguar I-PACE gear position, E-GMP motor and inverter temperatures (Genesis GV60 84, Hyundai Ioniq 5 72, the front motor of the Ioniq 5 N 84 and the Kia EV9 100), Nissan Townstar EV 45 battery (SoC, SoH, voltage, current), Audi e-tron 12 V battery temperature, Lynk & Co 02 charger voltage and DC/DC power, VW ID.3 / ID.4, Skoda Enyaq and Audi Q4 charger voltages, smart EQ fortwo / forfour charger temperatures. Some new values are still preliminary."
+    },
+    {
+      "version": "2.0.0",
       "build": 1038,
       "tag": "v2.0.0-1038",
       "publishedAt": "2026-12-14T17:37:08Z",
