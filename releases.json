@@ -5,6 +5,16 @@
   "releases": [
     {
       "version": "2.0.0",
+      "build": 1038,
+      "tag": "v2.0.0-1038",
+      "publishedAt": "2026-12-14T17:37:08Z",
+      "apk": "evdash-2.0.0-1038.apk",
+      "sha256": "161c137a5e5f3573b0dad86fcec3b77e3c9bfd283d2c3b5c750154ef33376ce2",
+      "downloadUrl": "https://github.com/NEXT176-s-r-o/evdash-releases/releases/download/v2.0.0-1038/evdash-2.0.0-1038.apk",
+      "notes": "2.0.0 (1038): Energy flow tab for hybrids, battery inlet temperature, CAN Sniffer stop fix, new or fixed values for 20+ models."
+    },
+    {
+      "version": "2.0.0",
       "build": 1037,
       "tag": "v2.0.0-1037",
       "publishedAt": "2026-12-13T15:34:20Z",
