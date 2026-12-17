@@ -4,12 +4,12 @@
   "packageId": "sk.next176.evdashapp",
   "release": {
     "version": "2.0.1",
-    "build": 1042,
-    "tag": "v2.0.1-1042",
-    "publishedAt": "2026-12-16T12:13:53Z",
-    "apk": "evdash-2.0.1-1042.apk",
-    "sha256": "a35d3afdc0b14106cc6f641cf1311a9a2095585577acb4a677654c5ada45ff05",
-    "downloadUrl": "https://github.com/NEXT176-s-r-o/evdash-releases/releases/download/v2.0.1-1042/evdash-2.0.1-1042.apk",
-    "notes": "2.0.1 (1042): Map sharing (new): share your live position privately with drivers you pair by QR code, with optional live telemetry for each recipient (sharing your own position needs Pro). Share while locked (per car, off by default) keeps sharing in the background while the phone is connected to that car. Optional start in the background with Android Auto. Navigation can find more chargers with Google Maps (up to 3 searches per app start). Vehicle list: 259 European hybrid and mild-hybrid variants as development entries; Dacia and Renault E-Tech full hybrids, Hyundai / Kia hybrids, Chery SHS-H, Ford S-MAX / Galaxy / Mondeo Hybrid, Toyota Auris and Lexus 300h read their battery values. Pre-purchase Check: optional sharing of the test with evDash for fleet comparisons; the checkbox lists everything that is sent. New or fixed values: Audi e-tron GT, Chevrolet Silverado EV / GMC Sierra EV cells, Hyundai Ioniq 6 BMS SoC, BYD Seal 5 DM-i, Mercedes EQC, Zeekr X, Chevrolet Volt, Mitsubishi Outlander PHEV, Peugeot e-3008 / e-5008 and Opel Grandland. Opening the dashboard no longer starts a second connection when the adapter is already connected. Some new values are still preliminary."
+    "build": 1043,
+    "tag": "v2.0.1-1043",
+    "publishedAt": "2026-12-17T08:49:23Z",
+    "apk": "evdash-2.0.1-1043.apk",
+    "sha256": "6760bd5c1690d66fb8d72360739aae04939792899dcb27e53a791b4ca6757d6b",
+    "downloadUrl": "https://github.com/NEXT176-s-r-o/evdash-releases/releases/download/v2.0.1-1043/evdash-2.0.1-1043.apk",
+    "notes": "2.0.1 (1043): Map sharing: share your phone's GPS position even without a car (Pro, while evDash is open); the paired car now shows on the Map tab with its distance and age, and the sharing screen has a demo mode. 13 new languages: Ukrainian, Russian, Croatian, Greek, Hindi, Latvian, Thai, Indonesian, Vietnamese, Malay, Portuguese (Brazil), Spanish (Latin America) and Traditional Chinese; please report wrong or unnatural wording. Battery: without a capacity reading from the car, the catalog capacity is no longer shown as measured (no \"user\" SoH). Cars whose energy counter updates only about every 30 s: charged energy and average power now rise smoothly. New or fixed values: Suzuki e Vitara 61 kWh cells and module temperatures, Opel / Vauxhall Astra Electric 54 kWh voltage and power, BYD Seal 5 DM-i cell numbers per module, Audi e-tron GT cell SoC and charger values, XPENG P7+ / G9 / G6 / P7 (2025+), Mitsubishi Outlander PHEV, Fiat Grande Panda Electric, Toyota bZ4X odometer and Ford S-MAX Hybrid cells. Some new values are still preliminary."
   }
 }
