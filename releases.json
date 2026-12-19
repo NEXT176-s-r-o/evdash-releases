@@ -4,6 +4,16 @@
   "packageId": "sk.next176.evdashapp",
   "releases": [
     {
+      "version": "2.0.2",
+      "build": 1044,
+      "tag": "v2.0.2-1044",
+      "publishedAt": "2026-12-19T11:54:55Z",
+      "apk": "evdash-2.0.2-1044.apk",
+      "sha256": "7194ab5bfc3f90b3b220316d424bfd116e824f72223668b733ceeee9e3712f64",
+      "downloadUrl": "https://github.com/NEXT176-s-r-o/evdash-releases/releases/download/v2.0.2-1044/evdash-2.0.2-1044.apk",
+      "notes": "2.0.2 (1044): Map sharing: scan the other phone's QR code again to complete a pairing, see who you share with and who shares with you, and revoke access with a confirmation; names from QR codes stay on your phone. The 13 languages added in 2.0.1 were reviewed against English (app, Android Auto, navigation and widget). VW Group MEB cars: speed and battery power update more often while driving. More reliable VIN reading after a reconnect. Drive: live consumption is red while the car draws energy. MINI Cooper SE: no more false 0 % state of charge. Mitsubishi Outlander PHEV 20 kWh: the charge reads SOC (OBD) and no electric range is estimated from uncalibrated data. New or extended values: Tata Curvv.ev 55 kWh, ORA 03 45 kWh, Mercedes-Benz EQV 300, Toyota RAV4 PHEV and Prius PHEV cell voltages, Ford Mustang Mach-E module temperatures, Volvo / Polestar drive unit temperatures, Fisker Ocean battery power in kW, BYD, Nissan LEAF, Kia EV9 and more. New 3D models: Skywell ET5 and XPENG G6. Some new values are still preliminary."
+    },
+    {
       "version": "2.0.1",
       "build": 1043,
       "tag": "v2.0.1-1043",
