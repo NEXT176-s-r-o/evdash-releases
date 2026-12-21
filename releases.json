@@ -5,6 +5,16 @@
   "releases": [
     {
       "version": "2.0.2",
+      "build": 1046,
+      "tag": "v2.0.2-1046",
+      "publishedAt": "2026-12-21T11:01:58Z",
+      "apk": "evdash-2.0.2-1046.apk",
+      "sha256": "d157250d3b9196820f55267fa19898c211e32cbee68c08bcd1d9fc700b681f10",
+      "downloadUrl": "https://github.com/NEXT176-s-r-o/evdash-releases/releases/download/v2.0.2-1046/evdash-2.0.2-1046.apk",
+      "notes": "2.0.2 (1046): New and untested, please report: Google Drive backups go to an \"evDash\" folder in My Drive that you can rename, and automatic backup also runs while the app is open, at most every five minutes. The earlier \"evDash logs\" folder stays in your Drive and your files are uploaded once more into the new folder. evDash M5 adapter: an imported log with the same name and size as an existing file but different content is now kept. The lowest and highest cell voltage and their difference now come only from a fresh, matching battery reading (Renault Zoe ZE50, MG4, earlier Hyundai and Kia EVs). Pre-purchase Check report: charging history, time parked at a high charge level, battery age and lifetime temperature, and model-specific battery health. VW ID. models and the related Škoda, Cupra and Audi models: the gear display tells B from D (new, please report), and an older module reading no longer replaces the battery temperature range. All Sensors: driving time per state-of-charge band on Škoda Enyaq 80 and Elroq 60, VW e-up! and Škoda Citigo-e iV; motor torque and inverter current on Nissan Ariya 87 kWh; an experimental inverter temperature on Peugeot e-208 and e-2008, Opel Corsa-e and Mokka-e, DS 3 Crossback. Navigation options follow the map colours and are in Czech. 57 new 3D car models. Several cars marked (dev) get preliminary new values."
+    },
+    {
+      "version": "2.0.2",
       "build": 1045,
       "tag": "v2.0.2-1045",
       "publishedAt": "2026-12-20T11:10:52Z",
