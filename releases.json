@@ -5,6 +5,16 @@
   "releases": [
     {
       "version": "2.0.2",
+      "build": 1048,
+      "tag": "v2.0.2-1048",
+      "publishedAt": "2026-12-24T20:02:53Z",
+      "apk": "evdash-2.0.2-1048.apk",
+      "sha256": "73cb72457cf858faf2e6a2a3486516f96e8a1112fe1455bfb9cf3d8498d3c0e2",
+      "downloadUrl": "https://github.com/NEXT176-s-r-o/evdash-releases/releases/download/v2.0.2-1048/evdash-2.0.2-1048.apk",
+      "notes": "2.0.2 (1048): Not yet tried in a car, please report what you see. A stop at a DC fast charger stays in one drive report. Plug-in hybrids: one drive cost, fuel plus electricity, and a home charge is recognised on BMW 225xe, Outlander, Eclipse Cross and Volvo S60 / V60 T6 / T8. Fault codes are erased only when evDash knows that the car stands still. Car Commands are sent again on Kia e-Niro 64 (2018-22), Hyundai Ioniq 38 (2019) and Kia Niro EV (2024). New range estimate for a car without driving history. Home screen widgets show the charge time left and its target. 12 V percent comes from the car's own battery sensor where it has one; fewer false red warnings. The charge alarm waits until the level holds for 30 s. The charging graph keeps the start of a long charge. Some low-cost adapters (V1.5 clones) that connected but gave no data should now keep reading. Less cut-off text on small phones and with large fonts. Tesla Model 3 / Y: cable, port and kind of an AC charge, corrected 12 V temperature. MG ZS EV: the real gear. Nissan Leaf 53 and 75 kWh, Audi A3 e-tron 8.8, Leapmotor B10 and C10, MG4 EV Urban 43: new readings or estimates. Many wrong or impossible values are gone. 29 more cars with basic readings."
+    },
+    {
+      "version": "2.0.2",
       "build": 1047,
       "tag": "v2.0.2-1047",
       "publishedAt": "2026-12-24T00:56:17Z",
