@@ -5,6 +5,16 @@
   "releases": [
     {
       "version": "2.0.2",
+      "build": 1047,
+      "tag": "v2.0.2-1047",
+      "publishedAt": "2026-12-24T00:56:17Z",
+      "apk": "evdash-2.0.2-1047.apk",
+      "sha256": "4316fc9f357f2b41a237f25671d0fd4de1e0f8265bd0a88671cd180293ed60db",
+      "downloadUrl": "https://github.com/NEXT176-s-r-o/evdash-releases/releases/download/v2.0.2-1047/evdash-2.0.2-1047.apk",
+      "notes": "2.0.2 (1047): New and not yet tried in a car, please report: speed and power are asked on every round while temperatures, counters and health take turns, so they refresh much faster on many cars (Nissan Leaf, e-NV200 and Ariya, Renault Zoe, Peugeot e-208 and its Opel, Citroën, DS, Fiat and Jeep relatives, Ford Mach-E, VW e-Golf and e-up!, Audi e-tron, XPeng, Jaecoo J5 and many (dev) cars). The APK is about a fifth smaller: 57 of the 85 3D cars are downloaded when you choose such a car, 0.8 to 2.5 MB, also over mobile data. Nissan Leaf and e-NV200 40: the charge is the one on the car's dashboard. VW ID. and related models: the odometer is the higher of the car's two counters, as on the dashboard. While evDash is open it keeps looking for a lost adapter. A trip no longer starts again in the middle of a drive. Battery Test Certificate: a chart and a PDF page with the spread between the highest and lowest cell. Tesla Pre-purchase Check: no battery grade unless the car gives a verified energy when new. Hyundai, Kia, Genesis: in Clear DTCs you tick the units to erase, now also ABS, airbag and steering, which are never ticked in advance; use it only in a parked car. Car Commands are sent only when the car says that it stands still; known problem: on Kia e-Niro 64 and Hyundai Ioniq 38 this build never sends them. Android's own backup now includes the battery history. Android Auto: an optional Elapsed tile for charging, average fuel consumption for hybrids on the Drive tile. ScanDoc Nano ET (DoIP) over Bluetooth, Wi-Fi or USB, experimental: not tried with a real adapter or car yet. Several cars marked (dev) get preliminary new values."
+    },
+    {
+      "version": "2.0.2",
       "build": 1046,
       "tag": "v2.0.2-1046",
       "publishedAt": "2026-12-21T11:01:58Z",
